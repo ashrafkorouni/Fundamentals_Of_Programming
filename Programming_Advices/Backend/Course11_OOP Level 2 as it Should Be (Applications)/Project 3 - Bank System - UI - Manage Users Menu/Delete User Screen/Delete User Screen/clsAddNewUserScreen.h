@@ -1,0 +1,177 @@
+#pragma once
+
+#include <iomanip>
+#include <vector>
+#include "clsUser.h"
+#include "clsScreen.h"
+#include "clsInputValidate.h"
+
+
+class clsAddNewUserScreen : protected clsScreen
+{
+private:
+
+	static void _ReadUserInfo(clsUser& User)
+	{
+		cout << "\nEnter First Name: ";
+		User.FirstName = clsInputValidate::ReadString();
+
+		cout << "\nEnter Last Name: ";
+		User.LastName = clsInputValidate::ReadString();
+
+		cout << "\nEnter Email: ";
+		User.Email = clsInputValidate::ReadString();
+
+		cout << "\nEnter Phone: ";
+		User.Phone = clsInputValidate::ReadString();
+
+		cout << "\nEnter Password: ";
+		User.Password = clsInputValidate::ReadString();
+
+		cout << "\nEnter Permission: ";
+		User.Permissions = _ReadPermissionsToSet();
+
+
+	}
+
+	static void _PrintUser(clsUser User)
+	{
+		cout << "\nUser Card:";
+		cout << "\n___________________";
+		cout << "\nFirstName   : " << User.FirstName;
+		cout << "\nLastName    : " << User.LastName;
+		cout << "\nFull Name   : " << User.FullName();
+		cout << "\nEmail       : " << User.Email;
+		cout << "\nPhone       : " << User.Phone;
+		cout << "\nUser Name   : " << User.UserName;
+		cout << "\nPassword    : " << User.Password;
+		cout << "\nPermissions : " << User.Permissions;
+		cout << "\n___________________\n";
+
+	}
+
+	static int _ReadPermissionsToSet()
+	{
+		int Permissions = 0;
+		char Answer = 'n';
+
+		cout << "\nDo you want to give full access? y/n? ";
+		cin >> Answer;
+
+		if (Answer == 'Y' || Answer == 'y')
+		{
+			return -1;
+		}
+
+
+		cout << "\nDo you want to give access to: \n";
+
+		cout << "\nShow Client List? y/n? ";
+		cin >> Answer;
+
+		if (Answer == 'Y' || Answer == 'y')
+		{
+			Permissions += clsUser::enPermissions::pListClient;
+		}
+
+		cout << "\nAdd New Client? y/n? ";
+		cin >> Answer;
+
+		if (Answer == 'Y' || Answer == 'y')
+		{
+			Permissions += clsUser::enPermissions::pAddNewClient;
+		}
+
+		cout << "\nDelete Client? y/n? ";
+		cin >> Answer;
+
+		if (Answer == 'Y' || Answer == 'y')
+		{
+			Permissions += clsUser::enPermissions::pDeleteClient;
+		}
+
+		cout << "\nUpdate Client? y/n? ";
+		cin >> Answer;
+
+		if (Answer == 'Y' || Answer == 'y')
+		{
+			Permissions += clsUser::enPermissions::pUpdateClients;
+		}
+
+		cout << "\nFind Client? y/n? ";
+		cin >> Answer;
+
+		if (Answer == 'Y' || Answer == 'y')
+		{
+			Permissions += clsUser::enPermissions::pFindCLient;
+		}
+
+		cout << "\nTransactions? y/n? ";
+		cin >> Answer;
+
+		if (Answer == 'Y' || Answer == 'y')
+		{
+			Permissions += clsUser::enPermissions::pTransactions;
+		}
+
+		cout << "\nManage Users? y/n? ";
+		cin >> Answer;
+
+		if (Answer == 'Y' || Answer == 'y')
+		{
+			Permissions += clsUser::enPermissions::pManageUsers;
+		}
+
+		return Permissions;
+	}
+
+public:
+
+	static void ShowAddNewUsersScreen()
+	{
+		_DrawScreenHeader("\t  Add New User Screen");
+
+		string Username = "";
+
+		cout << "\nPlease Enter Username: ";
+		Username = clsInputValidate::ReadString();
+
+		while (clsUser::IsUserExist(Username))
+		{
+			cout << "\nUser Is Already Exist, Choose Another One: ";
+			Username = clsInputValidate::ReadString();
+		}
+		clsUser NewUser = clsUser::GetAddNewUserObject(Username);
+
+		_ReadUserInfo(NewUser);
+
+		clsUser::enSaveResults SaveResults;
+		
+		SaveResults = NewUser.Save();
+
+		switch (SaveResults)
+		{
+		case clsUser::enSaveResults::svSucceeded:
+		{
+			cout << "\nUser Added Successfully :-)\n";
+			_PrintUser(NewUser);
+			break;
+		}
+		case clsUser::enSaveResults::svFaildEmptyObject:
+		{
+			cout << "\nError User was not saved because it's Empty";
+			break;
+
+		}
+		case clsUser::enSaveResults::svFaildUserExists:
+		{
+			cout << "\nError User was not saved because UserName is used!\n";
+			break;
+
+		}
+		}
+		
+
+	}
+};
+

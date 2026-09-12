@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35919.96 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Setw Manipulator", "Setw Manipulator\Setw Manipulator.vcxproj", "{930A5779-C65C-4802-9FF8-A2CCF55BC094}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{930A5779-C65C-4802-9FF8-A2CCF55BC094}.Debug|x64.ActiveCfg = Debug|x64
+		{930A5779-C65C-4802-9FF8-A2CCF55BC094}.Debug|x64.Build.0 = Debug|x64
+		{930A5779-C65C-4802-9FF8-A2CCF55BC094}.Debug|x86.ActiveCfg = Debug|Win32
+		{930A5779-C65C-4802-9FF8-A2CCF55BC094}.Debug|x86.Build.0 = Debug|Win32
+		{930A5779-C65C-4802-9FF8-A2CCF55BC094}.Release|x64.ActiveCfg = Release|x64
+		{930A5779-C65C-4802-9FF8-A2CCF55BC094}.Release|x64.Build.0 = Release|x64
+		{930A5779-C65C-4802-9FF8-A2CCF55BC094}.Release|x86.ActiveCfg = Release|Win32
+		{930A5779-C65C-4802-9FF8-A2CCF55BC094}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {4D6B0169-5B9D-4BF2-9951-7A5420E8C658}
+	EndGlobalSection
+EndGlobal

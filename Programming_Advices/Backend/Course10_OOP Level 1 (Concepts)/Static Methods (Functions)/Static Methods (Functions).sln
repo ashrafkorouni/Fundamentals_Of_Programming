@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.2.32630.192
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Static Methods (Functions)", "Static Methods (Functions)\Static Methods (Functions).vcxproj", "{EBB3F47C-F6B6-4945-9F67-D4D64CFC9946}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{EBB3F47C-F6B6-4945-9F67-D4D64CFC9946}.Debug|x64.ActiveCfg = Debug|x64
+		{EBB3F47C-F6B6-4945-9F67-D4D64CFC9946}.Debug|x64.Build.0 = Debug|x64
+		{EBB3F47C-F6B6-4945-9F67-D4D64CFC9946}.Debug|x86.ActiveCfg = Debug|Win32
+		{EBB3F47C-F6B6-4945-9F67-D4D64CFC9946}.Debug|x86.Build.0 = Debug|Win32
+		{EBB3F47C-F6B6-4945-9F67-D4D64CFC9946}.Release|x64.ActiveCfg = Release|x64
+		{EBB3F47C-F6B6-4945-9F67-D4D64CFC9946}.Release|x64.Build.0 = Release|x64
+		{EBB3F47C-F6B6-4945-9F67-D4D64CFC9946}.Release|x86.ActiveCfg = Release|Win32
+		{EBB3F47C-F6B6-4945-9F67-D4D64CFC9946}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {967F9170-381E-457C-A448-5F6B1F5CE6B2}
+	EndGlobalSection
+EndGlobal

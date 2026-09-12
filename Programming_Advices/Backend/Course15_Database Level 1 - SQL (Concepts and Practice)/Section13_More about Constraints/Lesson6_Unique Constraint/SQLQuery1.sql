@@ -1,0 +1,41 @@
+
+
+
+CREATE TABLE Persons
+(
+	ID INT UNIQUE ,
+	FirstName NVARCHAR(255) NOT NULL,
+	LastName NVARCHAR(255),
+	Age INT
+);
+
+
+CREATE TABLE Persons
+(
+	ID INT NOT NULL,
+	FirstName NVARCHAR(255) NOT NULL,
+	LastName NVARCHAR(255),
+	Age INT
+
+	CONSTRAINT UK_Person UNIQUE (ID, FirstName)
+);
+
+
+
+CREATE TABLE Persons
+(
+	ID INT ,
+	FirstName NVARCHAR(255) NOT NULL,
+	LastName NVARCHAR(255),
+	Age INT
+);
+
+ALTER TABLE Persons
+ADD UNIQUE (ID)
+
+ALTER TABLE Persons
+ADD CONSTRAINT UK_Person UNIQUE (FirstName)
+
+
+ALTER TABLE Persons
+DROP CONSTRAINT UK_Person 

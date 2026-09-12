@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="QueueLine.vcxproj" Id="50b80409-6b6a-416c-a940-e09781677c3d" />
+</Solution>

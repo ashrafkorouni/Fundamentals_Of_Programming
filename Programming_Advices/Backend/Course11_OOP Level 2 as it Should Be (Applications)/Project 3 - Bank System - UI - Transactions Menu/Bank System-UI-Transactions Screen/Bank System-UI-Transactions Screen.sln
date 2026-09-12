@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.2.32630.192
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Bank System-UI-Transactions Screen", "Bank System-UI-Transactions Screen\Bank System-UI-Transactions Screen.vcxproj", "{B1DE2A64-7842-41BD-BF05-3467799C5B58}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B1DE2A64-7842-41BD-BF05-3467799C5B58}.Debug|x64.ActiveCfg = Debug|x64
+		{B1DE2A64-7842-41BD-BF05-3467799C5B58}.Debug|x64.Build.0 = Debug|x64
+		{B1DE2A64-7842-41BD-BF05-3467799C5B58}.Debug|x86.ActiveCfg = Debug|Win32
+		{B1DE2A64-7842-41BD-BF05-3467799C5B58}.Debug|x86.Build.0 = Debug|Win32
+		{B1DE2A64-7842-41BD-BF05-3467799C5B58}.Release|x64.ActiveCfg = Release|x64
+		{B1DE2A64-7842-41BD-BF05-3467799C5B58}.Release|x64.Build.0 = Release|x64
+		{B1DE2A64-7842-41BD-BF05-3467799C5B58}.Release|x86.ActiveCfg = Release|Win32
+		{B1DE2A64-7842-41BD-BF05-3467799C5B58}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {7194FCA3-181C-4A7C-82C7-955083F47C5A}
+	EndGlobalSection
+EndGlobal

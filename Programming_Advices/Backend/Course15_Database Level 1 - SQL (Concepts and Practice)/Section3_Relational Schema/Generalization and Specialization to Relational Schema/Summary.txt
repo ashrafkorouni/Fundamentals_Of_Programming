@@ -1,0 +1,4 @@
+To convert Generalization of Specialization into Relational Schema:
+
+1-Remember that the relationship is always one-to-One.
+2-You take the primary key from the parent entity and put it as foreign key in the child entity.

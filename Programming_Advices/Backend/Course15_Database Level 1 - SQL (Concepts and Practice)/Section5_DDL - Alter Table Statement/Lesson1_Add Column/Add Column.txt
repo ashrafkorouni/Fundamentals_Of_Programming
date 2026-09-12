@@ -1,0 +1,11 @@
+Add Column in a Table
+
+We can add columns in a table using the ALTER TABLE command with the ADD clause. For example,
+
+------------------------------
+ALTER TABLE Employees
+ADD Gender char(1);
+------------------------------
+"Run Code"
+
+Here, the SQL command adds a column named Gender in the Employees table.

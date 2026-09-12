@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35919.96 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Ranged Loop", "Ranged Loop\Ranged Loop.vcxproj", "{36622FB8-4843-4F15-8050-747B67162A33}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{36622FB8-4843-4F15-8050-747B67162A33}.Debug|x64.ActiveCfg = Debug|x64
+		{36622FB8-4843-4F15-8050-747B67162A33}.Debug|x64.Build.0 = Debug|x64
+		{36622FB8-4843-4F15-8050-747B67162A33}.Debug|x86.ActiveCfg = Debug|Win32
+		{36622FB8-4843-4F15-8050-747B67162A33}.Debug|x86.Build.0 = Debug|Win32
+		{36622FB8-4843-4F15-8050-747B67162A33}.Release|x64.ActiveCfg = Release|x64
+		{36622FB8-4843-4F15-8050-747B67162A33}.Release|x64.Build.0 = Release|x64
+		{36622FB8-4843-4F15-8050-747B67162A33}.Release|x86.ActiveCfg = Release|Win32
+		{36622FB8-4843-4F15-8050-747B67162A33}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {59EE1095-73C4-4B3D-8002-6EB8883B47C5}
+	EndGlobalSection
+EndGlobal
