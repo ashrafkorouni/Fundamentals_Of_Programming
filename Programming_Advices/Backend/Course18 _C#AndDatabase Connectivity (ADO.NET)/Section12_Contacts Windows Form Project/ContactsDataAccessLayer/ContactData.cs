@@ -97,7 +97,7 @@ namespace ContactsDataAccessLayer
             if (ImagePath!="" && ImagePath!=null)
                 command.Parameters.AddWithValue("@ImagePath", ImagePath);
              else
-                command.Parameters.AddWithValue("@ImagePath", System.DBNull.Value );
+                command.Parameters.AddWithValue("@ImagePath", System.DBNull.Value );    
 
             try
             {
