@@ -40,7 +40,7 @@
             this.myUserControl1.Name = "myUserControl1";
             this.myUserControl1.Size = new System.Drawing.Size(455, 198);
             this.myUserControl1.TabIndex = 0;
-            this.myUserControl1.OnCalculationComplet += new System.Action<int>(this.myUserControl1_OnCalculationComplet);
+            this.myUserControl1.OnCalculationComplet += new System.Action<int>(this.myUserControl1_OnCalculationComplet1);
             // 
             // Form1
             // 

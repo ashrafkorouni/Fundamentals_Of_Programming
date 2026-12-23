@@ -17,7 +17,7 @@ namespace Lesson01_SimpleEventWithParameter
             InitializeComponent();
         }
 
-        private void myUserControl1_OnCalculationComplet(int obj)
+        private void myUserControl1_OnCalculationComplet1(int obj)
         {
             int result = obj;
 

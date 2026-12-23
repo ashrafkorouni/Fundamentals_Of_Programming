@@ -115,13 +115,18 @@ internal class Program
         SMSService smsService = new SMSService();
         ShippingService shippingService = new ShippingService();
 
+        
+        
         emailService.Subscribe(order);
-        smsService.Subscribe(order);
+        
         shippingService.Subscribe(order);
         
-        order.Create(1, 500, "Ashraf@gmail.com");
-
-
+        //order.Create(1, 500, "Ashraf@gmail.com");
+        
+        
+        
+        emailService.UnSubscribe(order);
+        smsService.Subscribe(order);
         //order.Create(2, 1500, "Ashraf33@gmail.com");
 
         Console.ReadLine();
